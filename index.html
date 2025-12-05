@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>Document</title>
+    <style>
+        @import 'animate.css';
+
+        #li1:hover{
+            color:rgb(195, 255, 31) ;
+        }
+        h4:hover{
+            color:rgb(195, 255, 31)  ;
+        }
+        #i1{
+            margin-left: 700px;
+            margin-top: 100px;
+        }
+        .left{
+            position: absolute;
+            color: white;
+            transform: rotate(90deg);
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 500px;
+        }
+        .right{
+            position: absolute;
+            color: white;
+            transform: rotate(90deg);
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 500px;
+            height: auto;
+            margin-left: 1500px;
+        }
+        #himg1{
+            display: none;
+        }
+        #colh1:hover #himg1{
+            display: block;
+        }
+        #himg2{
+            display: none;
+        }
+        #colh2:hover #himg2{
+            display: block;
+        }
+        #himg3{
+            display: none;
+        }
+        #colh3:hover #himg3{
+            display: block;
+
+        }
+        #ih2{
+            color: white;
+            font-weight: bold;
+        }
+        #ih2:hover{
+            color: #c9f31d;
+        }
+        #ih3{
+            color: white;
+            font-weight: bold;
+        }
+        #ih3:hover{
+            color: #c9f31d;
+        }
+        #ih4{
+            color: white;
+            font-weight: bold;
+        }
+        #ih4:hover{
+            color: #c9f31d;
+        }
+        #span1{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        #span1:hover{
+            color: #c9f31d;
+        }
+        #span2{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        #span2:hover{
+            color: #c9f31d;
+        }
+        #span3{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        #span3:hover{
+            color: #c9f31d;
+        }
+        #span4{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        #span4:hover{
+            color: #c9f31d;
+        }
+        #span5{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        #span5:hover{
+            color: #c9f31d;
+        }
+        #span6{
+            font-size: 40px;
+            font-weight: bold;
+        }
+        #span6:hover{
+            color: #c9f31d;
+        }
+        #bt1{
+            padding: 30px 30px 30px 20px;
+            background-color: black;
+            color: white;
+            border: solid 1px gray;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+        #bt2{
+            padding: 30px 30px 30px 20px;
+            background-color: black;
+            color: white;
+            border: solid 1px gray;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+        #bt3{
+            padding: 30px 30px 30px 20px;
+            background-color: black;
+            color: white;
+            border: solid 1px gray;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+        #bt4{
+            padding: 30px 30px 30px 20px;
+            background-color: black;
+            color: white;
+            border: solid 1px gray;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+        #bt1:hover{
+            background-color: #c9f31d;
+            color: black;
+        }
+        #bt2:hover{
+            background-color: #c9f31d;
+            color: black;
+        }
+        #bt3:hover{
+            background-color: #c9f31d;
+            color: black;
+        }
+        #bt4:hover{
+            background-color: #c9f31d;
+            color: black;
+        }
+
+        .fill-text {
+    font-size: 4rem;
+    font-weight: bold;
+    color: transparent;
+    background: linear-gradient(to right, #c9f31d 50%, white 50%);
+    background-size: 200% 100%;
+    background-position: 100% 0;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: fill-left-right 3s forwards;
+  }
+
+  @keyframes fill-left-right {
+    0% {
+      background-position: 100% 0;
+    }
+    100% {
+      background-position: 0 0;
+    }
+  }
+    </style>
+</head>
+
+<body style="background-color: black;" >
+    <div class="left d-sm-none d-lg-block">
+                <p>(+02)-574-328-301<span style="margin-left: 100px;">SCROLL DOWN -------></span></p>
+            </div>
+            <div class="right d-sm-none d-lg-block" style="width: 500px;">
+                <p>Follow Me ------------><span><img style="margin-left: 10px;filter: brightness(0) invert(1);" src="https://www.svgrepo.com/show/503338/facebook.svg" height="20px" width="20px" alt=""></span>
+                <span><img style="margin-left: 30px;filter: brightness(0) invert(1);" src="https://www.svgrepo.com/show/494217/twitter.svg" height="20px" width="20px" alt=""></span>
+            <span><img style="margin-left: 30px;filter: brightness(0) invert(1);" src="https://www.svgrepo.com/show/521711/instagram.svg" height="20px" width="20px" alt=""></span>
+            <span><img src="https://www.svgrepo.com/show/478280/internet-2.svg" style="margin-left: 30px; filter: brightness(0) invert(1);" height="20px" width="20px"/></span>
+            <span><img style="margin-left: 30px; filter: brightness(0) invert(1);" src="https://www.svgrepo.com/show/521725/linkedin.svg" height="20px" width="20px" alt=""></span>
+              </p>  
+            </div>
+    <header class="sticky-top">
+        <div class="container-fluid">
+            <nav class="navbar w-full">
+            <div class="row" style="background-color: black;width: 100%;">
+                <div class="col-6 col-sm-6 col-lg-3" >
+                    <img style="width:150px;" class="my-2 px-2 pt-3 " src="https://bestwpware.com/html/tf/matias-php/assets/img/logo/logo.png">
+                </div>
+                <div class="col-6 d-none d-lg-block col-lg-6">
+            <ul class="list-inline my-4 text-light">
+                <li id="li1" class="list-inline-item">HOME</li>
+                <li id="li1" class="list-inline-item ps-2 mt-2">ABOUT</li>
+                <li id="li1" class="list-inline-item ps-2">WORK</li>
+                <li id="li1" class="list-inline-item ps-2">SERVICES</li>
+                <li id="li1" class="list-inline-item ps-2">TESTIMONIAL</li>
+                <li id="li1" class="list-inline-item ps-2">BLOG</li>
+                <li id="li1" class="list-inline-item ps-2">CONTENT</li>
+            </ul> 
+                </div>
+                <div class="col-6 col-lg-3 d-flex justify-content-end gap-1" >
+                    <button class="my-4 p-3 rounded " style="background-color: #c9f31d;border: none;">Let's Talk →</button>
+                    <button class="my-4 p-3 rounded " style="border: none;"> == </button>
+                </div>
+            </div> 
+        </nav>
+        </div>
+        
+    </header>
+    <div class="container" style="background-color: black; height: auto;">
+        
+        <div class="row-12 d-flex">
+            <div class="col-12 col-sm-6 col-lg-7 text-light">
+                <h4 style="margin-top: 200px;">Currently available for freelance<br>Worldwide</h4><hr style="border: solid 1px white; width: 55%;">
+                <h1 style="font-size: 110px;">Creative Visual<br><span style="font-size: 110px;" class="fill-text">Designer</span></h1>
+                <div class="flex">
+                    <img src="https://static.vecteezy.com/system/resources/previews/008/675/314/original/spiral-arrow-hand-drawn-illustration-vector.jpg" height="80px" width="70px" class="m-5 animate__animated animate__swing">
+                <img src="https://cdn-icons-png.flaticon.com/512/8619/8619671.png" height="60px" width="60px" alt="" class="mt5 animate__animated animate__heartBeat" style="margin-left: 10px;filter: brightness(0) invert(1);" ><span style="color: white;margin-left: 10px;margin-top: 60px; font-size: 18px;position: absolute;">Work <br> progress</span>
+                </div>
+            </div>
+            
+            <div class="col col-sm-6 col-lg-5">
+                <img class="img-fluid" src="https://bestwpware.com/html/tf/matias-php/assets/img/banner/banner-man.png">
+            </div>       
+        </div>
+    </div>
+    
+    <div class="container" style="background-color: #141410;">
+        <div class="row">
+        <marquee style="background-color: #c9f31d"><h1 class="my-3">Business Branding * Mobile Application Design * UI/UX Mobile Design * Website Design & Logo</h1></marquee>
+    </div>
+        <div class="row" style="height: 100px;"></div>
+        <div class="row" id="animatedSection">
+            <div class="col-12">
+                <img class=" mx-auto d-block" src="https://bestwpware.com/html/tf/matias-php/assets/img/about/section-star.png" height="40px" width="40px">
+            </div>
+            <div class="row mt-5 animate__animated  animate__backInUp">
+                <h2 style="color: white;text-align: center;font-size: 38px;">I'M David Matias, I'm a Brand & Webflow Designer,Currently residing<br> in the lush Victoria Street London, Matias operatesglobally and is<br> ready to take on any design challenges</h2>
+            </div>
+            <div class="col d-flex mt-5 mb-5 justify-content-center">
+                <button class=" p-3 rounded" style="border: none;color: black;background-color: #c9f31d;">ABOUT ME</button>
+                <button class=" p-3 ms-4 rounded bg-dark" style="border: none;color: white;">EXPERIENCE</button>
+                <button class=" p-3 ms-4 rounded bg-dark" style="border: none;color: white;">EDUCATION</button>
+                <button class=" p-3 ms-4 rounded bg-dark" style="border: none;color: white;">SKILLS</button>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5 mb-5" style="height: auto; background-color: #212529;">
+        <div class="row">
+            <div class="col-12 col-lg-4 animate__animated animate__backInUp mt-5">
+                <img class=" img-fluid ms-5" src="https://bestwpware.com/html/tf/matias-php/assets/img/about/personal-infothumb.png" height="470px" width="440px">
+            </div>
+            <div class="col text-light ms-5 ps-5 mt-5 mb-5">
+                <h1 class=" animate__animated animate__backInUp">Personal Info</h1>
+                <p class="me-4 mt-3 animate__animated animate__backInUp">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, tenetur deserunt sunt aliquid voluptatum praesentium obcaecati libero rerum saepe eveniet culpa assumenda vel, corporis consectetur voluptate</p>
+                <div class="row mt-5 flex gap-4 animate__animated animate__backInUp">
+                    <div class="col-5 col-sm-12 col-lg-5 rounded  pt-4 ps-4" style="background-color:rgb(29, 29, 29);height: 130px;color: gray;">Email<br><br><span style="font-size: 18px;color: white;">Matias999@gmail.com</span></div>
+                    <div class="col-5 col-sm-12 col-lg-5 sm-ms-3 rounded  pt-4 ps-4" style="background-color:rgb(29, 29, 29);height: 130px;color: gray;">Phone<br><br><span style="font-size: 18px;color: white;">+(2) 871 832 023</span></div>
+                </div>
+                <div class="row text-light mt-4 flex gap-4 animate__animated animate__backInUp">
+                    <div class="col-4 col-sm-10 col-lg-5 rounded  pt-4 ps-4" style="background-color:rgb(29, 29, 29);height: 130px;color: gray;">Address<br><br><span style="font-size: 18px;color: white;">Victoria Street London,</span> </div>
+                    <div class="col-4 col-sm-10 col-lg-5 rounded pt-4 ps-4" style="background-color:rgb(29, 29, 29);height: 130px;color: gray;">Follow<br><br>
+                        <img style="filter: brightness(0) invert(1);" src="https://www.svgrepo.com/show/503338/facebook.svg" height="20px" width="20px">
+                    <img style="filter: brightness(0) invert(1);" class="ms-2" src="https://www.svgrepo.com/show/494217/twitter.svg" height="20px" width="20px">
+                    <img style="filter: brightness(0) invert(1);" class="ms-2" src="https://www.svgrepo.com/show/521711/instagram.svg" height="20px" width="20px">
+                    <img style="filter: brightness(0) invert(1);" class="ms-2" src="https://www.svgrepo.com/show/478280/internet-2.svg" height="20px" width="20px">
+                    <img style="filter: brightness(0) invert(1);" class="ms-2" src="https://www.svgrepo.com/show/521725/linkedin.svg" height="20px" width="20px"></div>
+                </div>
+            </div>
+            
+        
+       
+        </div>
+    </div>
+    <div class="container" style="background-color: black;">
+        <div class="row" style="height: 70px;"></div>
+        <div class="row">
+        <marquee direction="right" style="background-color: #c9f31d"><h1 class="my-3">* 1520+ Projects Completed * 1020+ Satisfies Clients * 80+ Team Members * 12+ World Wide Languages * </h1></marquee>
+    </div>
+    </div> 
+    <div class="container  animate__animated animate__backInUp" style="height: auto;background-color: #141410;margin-top: 150px;">
+        <div class="row" style="height: auto;"></div>
+        <div class="row">
+            <div class="col  text-light"><h1>Our Awards</h1></div>
+            <div class="col mt-3" style="color: #c9f31d;text-align: end;">View My Work →</div>
+        </div><hr style="border: solid 1px white;">                                                 
+        <div class="row text-light">
+            <div class="col  my-4">Site Of The Day</div>
+            <div class="col my-4" style="text-align: center;">Css & Animation</div>
+            <div class="col my-4 me-5" style="text-align: end;">2018</div>
+        </div><hr style="border: solid 1px white;">
+        <div class="row text-light">
+            <div class="col my-4">Best Business Model</div>
+            <div class="col my-4" style="text-align: center;">New Strategy</div>
+            <div class="col my-4 me-5" style="text-align: end;">2019</div>
+        </div><hr style="border: solid 1px white;">
+        <div class="row text-light">
+            <div class="col my-4">Motion Graphic</div>
+            <div class="col my-4" style="text-align: center;">3D & Visual Effect</div>
+            <div class="col my-4 me-5" style="text-align: end;">2020</div>
+        </div><hr style="border: solid 1px white;">
+        <div class="row text-light">
+            <div class="col my-4">Video Design</div>
+            <div class="col my-4" style="text-align: center;">Css & Animation</div>
+            <div class="col my-4 me-5" style="text-align: end;">2022</div>
+        </div><hr style="border: solid 1px white;">
+        
+    </div> 
+    <div class="container" style="background-color: black; height: auto;">
+        <div class="row">
+            <div class="col-12" style="color: #c9f31d; text-align: center; margin-top: 130px;font-size: 25px;"><i class="animate__animated animate__fadeInDown">------Complete Project------</i></div>
+            <div class="col-12 mt-4" style=" text-align: center;"><h1 style="font-size: 55px; color: white;" class="animate__animated animate__fadeInDown">Look At My Portfolio And Give Me<br> Your Feedback</h1></div>
+        </div>
+        <div class="row" style="margin-top: 50px;">
+            <div class="col-6 col-sm-12 col-lg-6">
+                <img class="img-fluid animate__animated animate__fadeInUp" src="https://bestwpware.com/html/tf/matias-php/assets/img/project/pro1.png" height="400px" width="100%" >
+                <p style="color: #c9f31d; margin-top: 30px;font-size: 20px;">PRODUCT DESIGN</p>
+                <h2 style="color: white;font-weight: bold;">Brand Identity & Motion Design
+                    <span><button class="rounded float-end" style="border: none;background-color: #c9f31d;padding: 0px 10px 8px 10px;">→</button></span></h2>
+                
+                <img class="img-fluid animate__animated animate__fadeInUp" src="https://bestwpware.com/html/tf/matias-php/assets/img/project/pro3.png" height="500px" width="100%" style=" margin-top: 70px;">
+                <p style="color: #c9f31d; margin-top: 50px;font-size: 20px;">PRODUCT DESIGN</p>
+                <h2 style="color: white;font-weight: bold;;">Design & Branding Mokeup
+                    <span><button class="rounded float-end" style="border: none;background-color: #c9f31d;padding: 0px 10px 8px 10px;align-content: end;">→</button></span></h2>
+
+                    <img class="img-fluid animate__animated animate__fadeInUp" src="https://bestwpware.com/html/tf/matias-php/assets/img/project/pro5.png" height="650px" width="100%" style=" margin-top: 70px;">
+                <p style="color: #c9f31d; margin-top: 50px;font-size: 20px;">UI/UX  DESIGN</p>
+                <h2 style="color: white;font-weight: bold;;">Mobile Application Development
+                    <span><button class="rounded float-end" style="border: none;background-color: #c9f31d;padding: 0px 10px 8px 10px;">→</button></span></h2>
+            
+            </div>
+            <div class="col col-sm-12 col-lg-6">
+                <img class="img-fluid animate__animated animate__fadeInUp" src="https://bestwpware.com/html/tf/matias-php/assets/img/project/pro2.png" height="600px" width="100%" >
+                <p style="color: #c9f31d; margin-top: 50px;font-size: 20px;">CREATIVE</p>
+                <h2 style="color: white;font-weight: bold;">Paper & Book Covers Design
+                    <span><button class="rounded float-end" style="border: none;background-color: #c9f31d;padding: 0px 10px 8px 10px;">→</button></span></h2>
+
+                <img class="img-fluid animate__animated animate__fadeInUp" src="https://bestwpware.com/html/tf/matias-php/assets/img/project/pro4.png" height="470px" width="100%" style="margin-top: 50px;">
+                <p style="color: #c9f31d; margin-top: 50px;font-size: 20px;">DESIGN & BRANDING</p>
+                <h2 style="color: white;font-weight: bold;">Creative Graphics Design
+                    <span><button class="rounded float-end" style="border: none;background-color: #c9f31d;padding: 0px 10px 8px 10px;">→</button></span></h2>
+
+                    <img class="img-fluid animate__animated animate__fadeInUp" src="https://bestwpware.com/html/tf/matias-php/assets/img/project/pro6.png" height="470px" width="100%" style="margin-top: 50px;">
+                <p style="color: #c9f31d; margin-top: 50px;font-size: 20px;">MOCEUP DESIGN</p>
+                <h2 style="color: white;font-weight: bold;">Brand Identity & Motion Design
+                    <span><button class="rounded float-end " style="border: none;background-color: #c9f31d;padding: 0px 10px 8px 10px;">→</button></span></h2>
+        
+
+            </div>
+        </div>
+        <div class="row animate__animated animate__fadeInDown">
+            <div class="col mb-5">
+                <div style="height: 200px;width: 200px;border-radius: 50%;background-color:#c9f31d;text-align: center;margin-top: 110px;justify-self: center;">
+                    <h5 style="padding-top: 50px;"><span style=" font-size: 50px;">→</span><br>Click More Work</h5>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <div class="container bg-dark" style="height:auto;">
+        <div class="row">
+            <div class="col-12 col-sm-12 col-lg-6" style="margin-top: 150px;">
+                <h5 class="ms-4 animate__animated animate__fadeInDown" style="color:#c9f31d;">-------Need A Project ?</h5>
+                <h1 class="mt-4 ms-4 animate__animated animate__fadeInDown" style="color: white;font-size: 55px;">Let's Work Together.<br> Fixed A Meeting</h1>
+                <hr class="mt-5 ms-4" style="border: solid 1px gray;">
+                
+                    <div class="row mt-4 animate__animated animate__fadeInUp">
+                        <div class="col-2 ms-4 ">
+                            <img  src="https://cdn.iconscout.com/icon/free/png-512/free-mail-icon-download-in-svg-png-gif-file-formats--email-letter-envelope-message-newslatter-android-user-interface-vol-2-pack-icons-2928.png?f=webp&w=256" height="60px" width="60px" style="border-radius: 50%;">
+                        </div>
+                        <div class="col"><p style="color: gray;font-size: 20px;">Email<br>
+                        <span style="color: white;font-size: 22px;">Davidmatias333@gmail.com</span></p></div>
+                    </div><hr  class="mt-4 ms-4" style="border: solid 1px gray;">
+                    <div class="row mt-4 animate__animated animate__fadeInUp">
+                        <div class="col-2 ms-4">
+                            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/location-icon-download-in-svg-png-gif-file-formats--place-map-gps-android-user-interface-vol-1-pack-icons-2982.png?f=webp&w=256" height="60px" width="60px" style="border-radius: 50%;">
+                        </div>
+                        <div class="col"><p style="color: gray;font-size: 20px;">Location<br>
+                        <span style="color: white;font-size: 22px;">Victoria Street London, England</span></p></div>
+                    </div><hr  class="mt-4 ms-4" style="border: solid 1px gray;">
+                    </div>
+        
+            <div class="col-6 col-lg-6 col-sm-12 mb-5">
+                <img class="img-fluid animate__animated animate__fadeIn" src="https://bestwpware.com/html/tf/matias-php/assets/img/project/project-need.png" height="650px" width="550px" style="margin-top: 50px;">
+            </div>
+            </div>
+
+    </div>
+
+</div>
+<div class="container" style="height: auto;background-color: black;">
+    <div class="row">
+            <div class="col-12 animate__animated animate__fadeInDown" style="color: #c9f31d; text-align: center; margin-top: 150px;font-size: 25px;"><i>------My Services------</i></div>
+            <div class="col-12 mt-4 animate__animated animate__fadeInDown" style=" text-align: center;"><h1 style="font-size: 55px; color: white;">Look At My Service And Give Me Your<br> Feedback</h1></div>
+        </div><hr style="border: solid 1px gray;">
+        <div class="row animate__animated animate__fadeInUp">
+            <div class="col-1"><p style="color: white;">01</p></div>
+            <div class="col-5 col-sm-12 col-lg-5"><p style="color: white;font-size: 20px;">Designer<br><span id="span1">Illustration Design</span></p></div>
+            <div class="col-5 col-sm-10 col-lg-5"><p style="color: gray;">Duis aute irure dolor in reprehenderit in voluptate velit<br> esse cillum dolore eu fugiat nulla pariatur. sunt in culpa<br> qui officia deserunt mollit</p></div>
+            <div class="col-1"><button class="rounded px-4 py-3" style="background-color: #c9f31d;color: black;border: none;justify-self: center;">→</button></div>
+        </div><hr style="border: solid 1px gray;">
+
+        <div class="row animate__animated animate__fadeInUp">
+            <div class="col-1"><p style="color: white;">02</p></div>
+            <div class="col-5 col-sm-12 col-lg-5"><p style="color: white;font-size: 20px;">Branding<br><span id="span2">Business Branding</span></p></div>
+            <div class="col-5 col-sm-10 col-lg-5"><p style="color: gray;">Duis aute irure dolor in reprehenderit in voluptate velit<br> esse cillum dolore eu fugiat nulla pariatur. sunt in culpa<br> qui officia deserunt mollit</p></div>
+            <div class="col-1"><button class="rounded px-4 py-3" style="background-color: #c9f31d;color: black;border: none;justify-self: center;">→</button></div>
+        </div><hr style="border: solid 1px gray;">
+
+        <div class="row animate__animated animate__fadeInUp">
+            <div class="col-1"><p style="color: white;">03</p></div>
+            <div class="col-5 col-sm-12 col-lg-5"><p style="color: white;font-size: 20px;">UI/UX Design<br><span id="span3">Web UI/UX Design</span></p></div>
+            <div class="col-5 col-sm-10 col-lg-5"><p style="color: gray;">Duis aute irure dolor in reprehenderit in voluptate velit<br> esse cillum dolore eu fugiat nulla pariatur. sunt in culpa<br> qui officia deserunt mollit</p></div>
+            <div class="col-1"><button class="rounded px-4 py-3" style="background-color: #c9f31d;color: black;border: none;justify-self: center;">→</button></div>
+        </div><hr style="border: solid 1px gray;">
+
+        <div class="row animate__animated animate__fadeInUp">
+            <div class="col-1"><p style="color: white;">04</p></div>
+            <div class="col-5 col-sm-12 col-lg-5"><p style="color: white;font-size: 20px;">Web Design<br><span id="span4">Application Design</span></p></div>
+            <div class="col-5 col-sm-10 col-lg-5"><p style="color: gray;">Duis aute irure dolor in reprehenderit in voluptate velit<br> esse cillum dolore eu fugiat nulla pariatur. sunt in culpa<br> qui officia deserunt mollit</p></div>
+            <div class="col-1"><button class="rounded px-4 py-3" style="background-color: #c9f31d;color: black;border: none;justify-self: center;">→</button></div>
+        </div><hr style="border: solid 1px gray;">
+
+        <div class="row animate__animated animate__fadeInUp">
+            <div class="col-1"><p style="color: white;">05</p></div>
+            <div class="col-5 col-sm-12 col-lg-5"><p style="color: white;font-size: 20px;">SEO Analytics<br><span id="span5">Digital Marketing</span></p></div>
+            <div class="col-5 col-sm-10 col-lg-5"><p style="color: gray;">Duis aute irure dolor in reprehenderit in voluptate velit<br> esse cillum dolore eu fugiat nulla pariatur. sunt in culpa<br> qui officia deserunt mollit</p></div>
+            <div class="col-1"><button class="rounded px-4 py-3" style="background-color: #c9f31d;color: black;border: none;justify-self: center;">→</button></div>
+        </div><hr style="border: solid 1px gray;">
+
+        <div class="row mb-5 animate__animated animate__fadeInUp">
+            <div class="col-1"><p style="color: white;">06</p></div>
+            <div class="col-5 col-sm-12 col-lg-5"><p style="color: white;font-size: 20px;">Web Design<br><span id="span6">Web Development</span></p></div>
+            <div class="col-5 col-sm-10 col-lg-5"><p style="color: gray;">Duis aute irure dolor in reprehenderit in voluptate velit<br> esse cillum dolore eu fugiat nulla pariatur. sunt in culpa<br> qui officia deserunt mollit</p></div>
+            <div class="col-1"><button class="rounded px-4 py-3" style="background-color: #c9f31d;color: black;border: none;justify-self: center;">→</button></div>
+        </div><hr style="border: solid 1px gray;">
+        
+
+</div>
+<div class="container bg-dark" style="height: auto;">
+    <div class="row" style="padding-top: 100px;">
+            <div class="col-12 animate__animated animate__fadeInDown" style="color: #c9f31d; text-align: center; margin-top: 110px;font-size: 25px;"><i>------Working Process------</i></div>
+            <div class="col-12 mt-4 animate__animated animate__fadeInDown" style=" text-align: center;"><h1 style="font-size: 55px; color: white;">Your Dream Website In Just<br> Few Steps</h1></div>
+        </div>
+       
+         <div class="row mt-3" style="padding-bottom: 150px;">
+             <div class="col-12 col-sm-6 col-lg-4 animate__animated animate__flipInX" style="border: solid 1px gray; border-radius: 10px;">
+                <h2 style="color: white;">Concept</h2>
+                <p class="mt-4" style="color: gray;font-size: 18px;">Nemo enim ipsam voluptatem voluptas sit<br> aspernatur aut odit aut fugit,</p>
+                <ul class="mt-4" style="font-size: 18px;">
+                    <li style="color: gray;">Reviewing any existing branding</li>
+                    <li style="color: gray;">Target audience and competitors research</li>
+                    <li style="color: gray;">Developing a strategy</li>
+                 </ul>
+             </div>
+
+             <div class="col-12 col-sm-6 col-lg-4 animate__animated animate__flipInX" style="border: solid 1px gray;border-radius: 10px;">
+                <h2 style="color: white;">Design</h2>
+                <p class="mt-4" style="color: gray;font-size: 18px;">Nemo enim ipsam voluptatem voluptas sit<br> aspernatur aut odit aut fugit,</p>
+                <ul class="mt-4" style="font-size: 18px;">
+                    <li style="color: gray;">Developing wireframes and mockup</li>
+                    <li style="color: gray;">Choosing typography, color palettes,</li>
+                    <li style="color: gray;">Refining the design</li>
+                </ul>
+             </div>
+
+             <div class="col-12 col-sm-6 col-lg-4 animate__animated animate__flipInX" style="border: solid 1px gray;border-radius: 10px;">
+                <h2 style="color: white;">Webflow</h2>
+                <p class="mt-4" style="color: gray;font-size: 18px;">Nemo enim ipsam voluptatem voluptas sit<br> aspernatur aut odit aut fugit,</p>
+                <ul class="mt-4" style="font-size: 18px;">
+                    <li style="color: gray;">Testing the website thoroughly launch</li>
+                    <li style="color: gray;">Choosing typography, color palettes,</li>
+                    <li style="color: gray;">Refining the design</li>
+                </ul>
+            </div>
+       </div>
+</div>
+
+<div class="container" style="background-color: black; height: auto;">
+    <div class="row">
+            <div class="col-12 animate__animated animate__fadeInDown" style="color: #c9f31d; text-align: center; margin-top: 150px;font-size: 25px;"><i>------Testimonial------</i></div>
+            <div class="col-12 mt-4 mb-5 animate__animated animate__fadeInUp" style=" text-align: center;"><h1 style="font-size: 55px; color: white;">Happy Words From Happy<br> Customer</h1></div>
+        </div>
+    <div class="row bg-dark flex gap-4">
+        <div class="col-2">
+            <img class="mt-5" src="https://bestwpware.com/html/tf/matias-php/assets/img/testimonial/man1.png" alt="">
+            <div class="col" style="padding-bottom: 100px;">
+                <img class="mt-5" src="https://bestwpware.com/html/tf/matias-php/assets/img/testimonial/man3.png" alt="">
+            </div>
+        </div>
+        <div class="col-7">
+            <div class="col" style="height: 100px;">
+             
+<div id="carouselExampleInterval" class="carousel slide animate__animated animate__fadeInUp" data-bs-ride="carousel" style="margin-top: 100px;">
+  <div class="carousel-inner" style="padding-top: 50px;">
+    <div class="carousel-item active" data-bs-interval="3000">
+      <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px"><br><br>
+            <p style="font-size: 20px;font-weight: bold;color: white;">There are many variations of passages of Lorem Ipsum available, by injected<br> humour, or randomised words which don't look even slightly believable. If you<br>
+                 going to use a passage of Lorem Ipsum, you need to be hidden in middle of.<br> All the Lorem Ipsum generators</p>
+            <h4 class="mt-5"  style="font-weight: bold;color: #c9f31d;">Nethan Jr</h4>
+            <p style="color: gray;font-size: 20px;">Business owner</p>
+    </div>
+    <div class="carousel-item" data-bs-interval="3000">
+      <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px"><br><br>
+            <p style="font-size: 20px;font-weight: bold;color: white;">There are many variations of passages of Lorem Ipsum available, by injected<br> humour, or randomised words which don't look even slightly believable. If you<br>
+                 going to use a passage of Lorem Ipsum, you need to be hidden in middle of.<br> All the Lorem Ipsum generators</p>
+            <h4 class="mt-5"  style="font-weight: bold;color: #c9f31d;">John Methcel</h4>
+            <p style="color: gray;font-size: 20px;">Business owner</p>
+    </div>
+    <div class="carousel-item" data-bs-interval="3000">
+      <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px">
+            <img src="https://cdn.iconscout.com/icon/premium/png-512-thumb/star-icon-download-in-svg-png-gif-file-formats--bookmark-favorite-shape-rank-user-needs-pack-interface-icons-28621.png?f=webp&w=256" height="25px" width="25px"><br><br>
+            <p style="font-size: 20px;font-weight: bold;color: white;">There are many variations of passages of Lorem Ipsum available, by injected<br> humour, or randomised words which don't look even slightly believable. If you<br>
+                 going to use a passage of Lorem Ipsum, you need to be hidden in middle of.<br> All the Lorem Ipsum generators</p>
+            <h4 class="mt-5"  style="font-weight: bold;color: #c9f31d;">Shawn Beltran</h4>
+            <p style="color: gray;font-size: 20px;">Business owner</p>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+                
+
+
+            </div>
+        </div>
+         <div class="col-4 col-sm-2" style="padding-bottom: 100px;">
+        <img class="mt-5" src="https://bestwpware.com/html/tf/matias-php/assets/img/testimonial/man2.png">
+    </div>
+    </div>
+   
+</div>
+<div class="container mt-5" style="background-color: black;height: auto;;padding-bottom: 70px;">
+    <div class="row mt-5 animate__animated animate__fadeInDown" style="text-align: center;">
+        <h4 style="font-weight: bold;color: white; margin-top: 100px">More than 100+ companies trusted us worldwide</h4><br><br>
+    </div>
+    <div class="row mb-5" style="padding-top: 40px;" >
+        <div class="col-3">
+            <img src="https://white.logodownload.org/wp-content/uploads/2020/11/google-white-logo.png" height="40px" width="100px" alt="">
+        </div>
+        
+        <div class="col-3">
+            <img src="https://cdn.prod.website-files.com/5da5f16a0608e650a9119bee/614bb1509d8828a3288ee453_hd-linkedin-white-logo-transparent-background-31623962286lx7yrezhte.png" height="40px" width="100px" alt="">
+        </div>
+
+        <div class="col-3">
+            <img src="https://freepnglogo.com/images/all_img/1707837093slack-logo-png-white.png" height="40px" width="110px" alt="">
+        </div>
+
+        <div class="col-3">
+            <img src="https://cdn.growwithnoot.com/uploads/white-amazon-logo-1.png" height="40px" width="110px" alt="">
+        </div>
+    </div>
+    
+</div>
+<div class="container mt-5" style="background-color: rgb(38, 37, 37);">
+    <div class="row">
+        <div class="col-4 col-sm-12 col-lg-4" style="justify-items: center;padding-top: 100px;">
+            <h4 style="color:#c9f31d ;">--------My Blogs</h4>
+            <h1 style="color: white;" class="animate__animated animate__fadeInDown">Recent Posts</h1>
+             <div style="height: 200px;width: 200px;border-radius: 50%;background-color:#c9f31d;text-align: center;margin-top: 80px;">
+                    <h5 style="padding-top: 50px;" class="animate__animated animate__fadeInDown"><span style=" font-size: 50px;">→</span><br>Click More Work</h5>
+                </div>
+        </div>
+        <div class="col-8 col-sm-12 col-lg-8">
+            <div  id="colh1" class="row flex gap-4 animate__animated animate__fadeInUp" style="padding-top: 100px;">
+                <hr style="border: solid 1px gray;">
+                <div class="col-6">
+                    <button style="background-color: transparent;color: gray;border-radius: 20px;padding:5px; border: solid 1px gray;">Sep 19 2025</button><br><br>
+                    <h2 id="ih2">Brand Design That<br> Helps The Company<br> Grow</h2>
+                </div>
+                <div class="col">
+                    <img class="img-fluid"  id="himg1" src="https://bestwpware.com/html/tf/matias-php/assets/img/blog/opa-blog.png">
+                </div>
+                <div class="col-1 mt-5">
+                    <button style="background-color: transparent;color:white;border-radius: 50px;padding:15px 20px 15px 20px; border: solid 1px white;">@</button>
+                </div>
+            </div>
+
+            <div id="colh2" class="row flex gap-4 animate__animated animate__fadeInUp">
+                <hr style="border: solid 1px gray;">
+                <div class="col-6">
+                    <button style="background-color: transparent;color: gray;border-radius: 20px;padding:5px; border: solid 1px gray;">Sep 19 2025</button><br><br>
+                    <h2 id="ih4">Brand Design That<br> Helps The Company<br> Grow</h2>
+                </div>
+                <div class="col">
+                    <img class="img-fluid" id="himg2" src="https://bestwpware.com/html/tf/matias-php/assets/img/blog/opa-blog.png">
+                </div>
+                <div class="col-1 mt-5">
+                    <button style="background-color: transparent;color:white;border-radius: 50px;padding:15px 20px 15px 20px; border: solid 1px white;">@</button>
+                </div>
+            </div>
+
+            <div id="colh3" class="row flex gap-4 animate__animated animate__fadeInUp" style="padding-bottom: 100px;">
+                <hr style="border: solid 1px gray;">
+                <div class="col-6">
+                    <button style="background-color: transparent;color: gray;border-radius: 20px;padding:5px; border: solid 1px gray;">Sep 19 2025</button><br><br>
+                    <h2 id="ih3">Brand Design That<br> Helps The Company<br> Grow</h2>
+                </div>
+                <div class="col">
+                    <img class="img-fluid" id="himg3" src="https://bestwpware.com/html/tf/matias-php/assets/img/blog/opa-blog.png">
+                </div>
+                <div class="col-1 mt-5">
+                    <button style="background-color: transparent;color:white;border-radius: 50px;padding:15px 20px 15px 20px; border: solid 1px white;">@</button>
+                </div>
+                <hr style="border: solid 1px gray;">
+            </div>
+            
+        </div>
+    </div>
+</div>
+<div class="container" style="background-color: black;padding-top: 150px;padding-bottom: 20px; ">
+    <div class="col-12  animate__animated animate__fadeInUp" style="text-align: center;border: solid 1px gray;border-radius: 20px;">
+            <h1 class="mt-3" style="color: white;font-size: 11vw;">GET IN TOUCH</h1>
+    </div>
+    <div class="row">
+        <div class="col-6 col-sm-12 col-lg-6 mt-5 mb-5">
+            <p style="color: white;font-size: 23px;">Hello, I'm David Matias, Website & User<br> Interface Designer based in London.</p><br><br>
+            <a style="color: white;font-size: 40px;" href="#">Davidmatias333@Gmail.Com</a>
+        </div>
+        <div class="col-12 lg-mt-5 mb-5 col-lg-3 flex">
+            <div>
+                <Button id="bt1" style="width: 100%;">Facebook<span style="margin-left: 110px;"> →</span></Button>
+            </div><br>
+            <div>
+                <Button id="bt2" style="width: 100%;"   class="mt-4" >Dribble<span style="margin-left: 129px;"> →</span></Button>
+            </div>
+        </div>
+        <div class="col-12 lg-mt-5 col-lg-3">
+            <div>
+                <Button id="bt3" style="width: 100%;">Instagram <span style="margin-left: 110px;"> →</span></Button> 
+            </div><br>        
+            <div>
+                <Button id="bt4" style="width: 100%;"  class="mt-4" >Webflow<span style="margin-left: 120px;"> →</span></Button>
+            </div>
+        </div>
+    </div>
+    
+</div>
+<div class="container flex gap-5" style="background-color: #414141;padding-top: 35px;padding-bottom: 30px;">
+    <div class="row">
+        <div class="col col-sm-12 col-lg-5 d-flex justify-content-center">
+        <p style="color: white;font-size: 20px;">Copyright © 2025 <span style="color:#c9f31d ;">Matias.</span> All rights reserved.</p>
+    </div>
+    <div class="col col-sm-12 col-lg-4 d-flex justify-content-center">
+        <div class="list-inline" style="color: white;">
+            <li class="list-inline-item">Terms & Condition</li>
+            <li class="list-inline-item">Privacy Policy</li>
+        </div>
+    </div>
+    <div class="col col-sm-12 col-lg-3 d-flex justify-content-center">
+        <button style="background-color: #c9f31d;color: black;padding: 10px 15px;border:none;border-radius: 10px; justify-self: center;">↑</button>
+    </div>
+    </div>
+    
+</div>
+</body>
+</html>
